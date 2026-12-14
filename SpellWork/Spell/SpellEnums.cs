@@ -48,7 +48,7 @@ namespace SpellWork.Spell
         DIFFICULTY_LFR_15TH_ANNIVERSARY = 151,
         DIFFICULTY_VISIONS_OF_NZOTH     = 152,
         DIFFICULTY_TEEMING_ISLAND       = 153
-    };
+    }
 
     /// <summary>
     ///
@@ -85,7 +85,7 @@ namespace SpellWork.Spell
         SPELLFAMILY_UNK100 = 100,   // smoke bomb
         SPELLFAMILY_DEMON_HUNTER = 107,
         SPELLFAMILY_EVOKER = 224
-    };
+    }
 
     /// <summary>
     ///
@@ -454,7 +454,7 @@ namespace SpellWork.Spell
         SPELL_EFFECT_359                                = 359,
         SPELL_EFFECT_360                                = 360,
         TOTAL_SPELL_EFFECTS
-    };
+    }
 
     /// <summary>
     ///
@@ -551,7 +551,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_DAMAGE_PERCENT_TAKEN                     = 87,
         SPELL_AURA_MOD_HEALTH_REGEN_PERCENT                     = 88,
         SPELL_AURA_PERIODIC_DAMAGE_PERCENT                      = 89,
-        SPELL_AURA_90                                           = 90,   // old SPELL_AURA_MOD_RESIST_CHANCE
+        SPELL_AURA_90                                           = 90,   // NYI
         SPELL_AURA_MOD_DETECT_RANGE                             = 91,
         SPELL_AURA_PREVENTS_FLEEING                             = 92,
         SPELL_AURA_MOD_UNATTACKABLE                             = 93,
@@ -586,7 +586,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_OFFHAND_DAMAGE_PCT                       = 122,
         SPELL_AURA_MOD_TARGET_RESISTANCE                        = 123,
         SPELL_AURA_MOD_RANGED_ATTACK_POWER                      = 124,
-        SPELL_AURA_MOD_MELEE_DAMAGE_TAKEN                       = 125,
+        SPELL_AURA_125                                          = 125,
         SPELL_AURA_MOD_MELEE_DAMAGE_TAKEN_PCT                   = 126,
         SPELL_AURA_RANGED_ATTACK_POWER_ATTACKER_BONUS           = 127,
         SPELL_AURA_MOD_FIXATE                                   = 128,
@@ -618,7 +618,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_STEALTH_LEVEL                            = 154,  //    Stealth Level Modifier
         SPELL_AURA_MOD_WATER_BREATHING                          = 155,  //    Mod Water Breathing
         SPELL_AURA_MOD_REPUTATION_GAIN                          = 156,  //    Mod Reputation Gain
-        SPELL_AURA_PET_DAMAGE_MULTI                             = 157,  //    Mod Pet Damage
+        SPELL_AURA_MOD_HEALING_PCT_DONE_PET                     = 157,  //    Mod Healing Pct Done (Pet)
         SPELL_AURA_ALLOW_TALENT_SWAPPING                        = 158,
         SPELL_AURA_NO_PVP_CREDIT                                = 159,
         SPELL_AURA_160                                          = 160,  // old SPELL_AURA_MOD_AOE_AVOIDANCE. Unused 4.3.4
@@ -660,7 +660,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_COOLDOWN                                 = 196,  // only 24818 Noxious Breath
         SPELL_AURA_MOD_ATTACKER_SPELL_AND_WEAPON_CRIT_CHANCE    = 197,
         SPELL_AURA_MOD_COMBAT_RATING_FROM_COMBAT_RATING         = 198,
-        SPELL_AURA_199                                          = 199,  // old SPELL_AURA_MOD_INCREASES_SPELL_PCT_TO_HIT. unused 4.3.4
+        SPELL_AURA_199                                          = 199,  // NYI
         SPELL_AURA_MOD_XP_PCT                                   = 200,
         SPELL_AURA_FLY                                          = 201,
         SPELL_AURA_IGNORE_COMBAT_RESULT                         = 202,
@@ -686,7 +686,7 @@ namespace SpellWork.Spell
         SPELL_AURA_REMOVE_TRANSMOG_COST                         = 222,
         SPELL_AURA_REMOVE_BARBER_SHOP_COST                      = 223,
         SPELL_AURA_MOD_TRAIT_NODE_ENTRY_RANK                    = 224,  // NYI; Amount = ranks, MiscValue[0] = TraitNodeEntryID, MiscValue[1] = TraitNodeID (there are leftover deprecated spells that still have data referring to its old implementation, SPELL_AURA_LEARN_TALENT)
-        SPELL_AURA_MOD_VISIBILITY_RANGE                         = 225,
+        SPELL_AURA_MOD_VISIBILITY_RANGE                         = 225,  // NYI
         SPELL_AURA_PERIODIC_DUMMY                               = 226,
         SPELL_AURA_PERIODIC_TRIGGER_SPELL_WITH_VALUE            = 227,
         SPELL_AURA_DETECT_STEALTH                               = 228,
@@ -698,8 +698,8 @@ namespace SpellWork.Spell
         SPELL_AURA_MECHANIC_DURATION_MOD_NOT_STACK              = 234,
         SPELL_AURA_MOD_HOVER_NO_HEIGHT_OFFSET                   = 235,
         SPELL_AURA_CONTROL_VEHICLE                              = 236,
-        SPELL_AURA_237                                          = 237,
-        SPELL_AURA_238                                          = 238,
+        SPELL_AURA_237                                          = 237,  // NYI
+        SPELL_AURA_238                                          = 238,  // NYI
         SPELL_AURA_MOD_SCALE_2                                  = 239,
         SPELL_AURA_MOD_EXPERTISE                                = 240,
         SPELL_AURA_FORCE_MOVE_FORWARD                           = 241,
@@ -718,7 +718,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_DISARM_OFFHAND                           = 254,
         SPELL_AURA_MOD_MECHANIC_DAMAGE_TAKEN_PERCENT            = 255,
         SPELL_AURA_NO_REAGENT_USE                               = 256,
-        SPELL_AURA_MOD_TARGET_RESIST_BY_SPELL_CLASS             = 257,
+        SPELL_AURA_257                                          = 257,  // NYI; MiscValue[0] = DissolveEffectID (aura changes skin)
         SPELL_AURA_OVERRIDE_SUMMONED_OBJECT                     = 258,
         SPELL_AURA_MOD_HOT_PCT                                  = 259,
         SPELL_AURA_SCREEN_EFFECT                                = 260,
@@ -726,7 +726,7 @@ namespace SpellWork.Spell
         SPELL_AURA_ABILITY_IGNORE_AURASTATE                     = 262,
         SPELL_AURA_DISABLE_CASTING_EXCEPT_ABILITIES             = 263,
         SPELL_AURA_DISABLE_ATTACKING_EXCEPT_ABILITIES           = 264,
-        SPELL_AURA_265                                          = 265,
+        SPELL_AURA_265                                          = 265,  // NYI
         SPELL_AURA_SET_VIGNETTE                                 = 266,
         SPELL_AURA_MOD_IMMUNE_AURA_APPLY_SCHOOL                 = 267,
         SPELL_AURA_MOD_ARMOR_PCT_FROM_STAT                      = 268,
@@ -738,7 +738,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_BLOCK_VALUE_FLAT                         = 274,  // NYI
         SPELL_AURA_MOD_IGNORE_SHAPESHIFT                        = 275,
         SPELL_AURA_MOD_DAMAGE_DONE_FOR_MECHANIC                 = 276,
-        SPELL_AURA_277                                          = 277,  // old SPELL_AURA_MOD_MAX_AFFECTED_TARGETS. unused 4.3.4
+        SPELL_AURA_277                                          = 277,  // NYI
         SPELL_AURA_MOD_DISARM_RANGED                            = 278,
         SPELL_AURA_INITIALIZE_IMAGES                            = 279,
         SPELL_AURA_MOD_ARMOR_PENETRATION_PCT                    = 280,
@@ -760,7 +760,7 @@ namespace SpellWork.Spell
         SPELL_AURA_SET_VEHICLE_ID                               = 296,
         SPELL_AURA_MOD_ROOT_DISABLE_GRAVITY                     = 297,
         SPELL_AURA_MOD_STUN_DISABLE_GRAVITY                     = 298,
-        SPELL_AURA_299                                          = 299,
+        SPELL_AURA_299                                          = 299,  // NYI
         SPELL_AURA_SHARE_DAMAGE_PCT                             = 300,
         SPELL_AURA_SCHOOL_HEAL_ABSORB                           = 301,
         SPELL_AURA_302                                          = 302,
@@ -778,14 +778,14 @@ namespace SpellWork.Spell
         SPELL_AURA_PREVENT_RESURRECTION                         = 314,
         SPELL_AURA_UNDERWATER_WALKING                           = 315,
         SPELL_AURA_SCHOOL_ABSORB_OVERKILL                       = 316,
-        SPELL_AURA_MOD_SPELL_POWER_PCT                          = 317,
+        SPELL_AURA_MOD_SPELL_POWER_PCT                          = 317,  // NYI
         SPELL_AURA_MASTERY                                      = 318,
         SPELL_AURA_MOD_MELEE_HASTE_NO_REGEN                     = 319,
-        SPELL_AURA_320                                          = 320,
+        SPELL_AURA_320                                          = 320,  // NYI
         SPELL_AURA_MOD_NO_ACTIONS                               = 321,
         SPELL_AURA_INTERFERE_ENEMY_TARGETING                    = 322,
-        SPELL_AURA_323                                          = 323,  // Not used in 4.3.4
-        SPELL_AURA_OVERRIDE_UNLOCKED_AZERITE_ESSENCE_RANK       = 324,  // testing aura
+        SPELL_AURA_323                                          = 323,  // NYI
+        SPELL_AURA_OVERRIDE_UNLOCKED_AZERITE_ESSENCE_RANK       = 324,  // NYI (testing aura)
         SPELL_AURA_LEARN_PVP_TALENT                             = 325,  // NYI
         SPELL_AURA_PHASE_GROUP                                  = 326,  // Puts the player in all the phases that are in the group with id = miscB
         SPELL_AURA_PHASE_ALWAYS_VISIBLE                         = 327,  // Sets PhaseShiftFlags::AlwaysVisible
@@ -801,7 +801,7 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_VENDOR_ITEMS_PRICES                      = 337,
         SPELL_AURA_MOD_DURABILITY_LOSS                          = 338,
         SPELL_AURA_MOD_CRIT_CHANCE_FOR_CASTER_PET               = 339,
-        SPELL_AURA_MOD_RESURRECTED_HEALTH_BY_GUILD_MEMBER       = 340,  // Increases health gained when resurrected by a guild member by X
+        SPELL_AURA_MOD_RESURRECTED_HEALTH_BY_GUILD_MEMBER       = 340,  // NYI Increases health gained when resurrected by a guild member by X
         SPELL_AURA_MOD_SPELL_CATEGORY_COOLDOWN                  = 341,  // Modifies cooldown of all spells using affected category
         SPELL_AURA_MOD_MELEE_RANGED_HASTE_NO_REGEN              = 342,
         SPELL_AURA_MOD_MELEE_DAMAGE_FROM_CASTER                 = 343,
@@ -811,27 +811,27 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_SPELL_COOLDOWN_BY_HASTE                  = 347,
         SPELL_AURA_MOD_MONEY_GAIN                               = 348,  // Modifies gold gains from source: [Misc = 0, Quests][Misc = 1, Loot]
         SPELL_AURA_MOD_CURRENCY_GAIN                            = 349,
-        SPELL_AURA_350                                          = 350,
+        SPELL_AURA_350                                          = 350,  // NYI
         SPELL_AURA_MOD_CURRENCY_CATEGORY_GAIN_PCT               = 351,
-        SPELL_AURA_352                                          = 352,
-        SPELL_AURA_MOD_CAMOUFLAGE                               = 353,  // NYI
+        SPELL_AURA_352                                          = 352,  // NYI
+        SPELL_AURA_353                                          = 353,  // NYI
         SPELL_AURA_MOD_HEALING_DONE_PCT_VERSUS_TARGET_HEALTH    = 354,  // Restoration Shaman mastery - mod healing based on target's health (less = more healing)
         SPELL_AURA_MOD_CASTING_SLOW_NO_STACK                    = 355,
         SPELL_AURA_PROVIDE_TOTEM_CATEGORY                       = 356,
-        SPELL_AURA_ENABLE_BOSS1_UNIT_FRAME                      = 357,
-        SPELL_AURA_WORGEN_ALTERED_FORM                          = 358,
+        SPELL_AURA_ENABLE_BOSS1_UNIT_FRAME                      = 357,  // NYI
+        SPELL_AURA_WORGEN_ALTERED_FORM                          = 358,  // NYI
         SPELL_AURA_MOD_HEALING_DONE_VERSUS_AURASTATE            = 359,
         SPELL_AURA_PROC_TRIGGER_SPELL_COPY                      = 360,  // Procs the same spell that caused this proc (Dragonwrath, Tarecgosa's Rest)
         SPELL_AURA_OVERRIDE_AUTOATTACK_WITH_MELEE_SPELL         = 361,
-        SPELL_AURA_362                                          = 362,  // Not used in 4.3.4
+        SPELL_AURA_362                                          = 362,  // NYI
         SPELL_AURA_MOD_NEXT_SPELL                               = 363,  // Used by 101601 Throw Totem - causes the client to initialize spell cast with specified spell
-        SPELL_AURA_364                                          = 364,  // Not used in 4.3.4
+        SPELL_AURA_364                                          = 364,
         SPELL_AURA_MAX_FAR_CLIP_PLANE                           = 365,  // Overrides client's View Distance setting to max("Fair", current_setting) and turns off terrain display
         SPELL_AURA_OVERRIDE_SPELL_POWER_BY_AP_PCT               = 366,  // NYI - Sets spellpower equal to % of attack power, discarding all other bonuses (from gear and buffs)
         SPELL_AURA_OVERRIDE_AUTOATTACK_WITH_RANGED_SPELL        = 367,  // NYI
-        SPELL_AURA_368                                          = 368,  // Not used in 4.3.4
-        SPELL_AURA_ENABLE_POWER_BAR_TIMER                       = 369,
-        SPELL_AURA_SPELL_OVERRIDE_NAME_GROUP                    = 370,  // picks a random SpellOverrideName id from a group (group id in miscValue)
+        SPELL_AURA_368                                          = 368,  // NYI
+        SPELL_AURA_ENABLE_POWER_BAR_TIMER                       = 369,  // NYI
+        SPELL_AURA_SPELL_OVERRIDE_NAME_GROUP                    = 370,  // NYI picks a random SpellOverrideName id from a group (group id in miscValue)
         SPELL_AURA_DISABLE_AUTOATTACK                           = 371,
         SPELL_AURA_OVERRIDE_MOUNT_FROM_SET                      = 372,  // NYI
         SPELL_AURA_MOD_INCREASE_SPEED_NO_CONTROL                = 373,
@@ -841,12 +841,12 @@ namespace SpellWork.Spell
         SPELL_AURA_CAST_WHILE_WALKING_ALL                       = 377,  // Enables casting all spells while moving
         SPELL_AURA_MOD_POSSESS_PET                              = 378,
         SPELL_AURA_MOD_MANA_REGEN_PCT                           = 379,
-        SPELL_AURA_380                                          = 380,
+        SPELL_AURA_380                                          = 380,  // NYI
         SPELL_AURA_MOD_DAMAGE_TAKEN_FROM_CASTER_PET             = 381,  // NYI
         SPELL_AURA_MOD_PET_STAT_PCT                             = 382,  // NYI
         SPELL_AURA_IGNORE_SPELL_COOLDOWN                        = 383,
-        SPELL_AURA_384                                          = 384,
-        SPELL_AURA_385                                          = 385,
+        SPELL_AURA_384                                          = 384,  // NYI
+        SPELL_AURA_385                                          = 385,  // NYI
         SPELL_AURA_386                                          = 386,
         SPELL_AURA_387                                          = 387,
         SPELL_AURA_MOD_TAXI_FLIGHT_SPEED                        = 388,  // NYI
@@ -860,7 +860,7 @@ namespace SpellWork.Spell
         SPELL_AURA_TRIGGER_SPELL_ON_POWER_AMOUNT                = 396,  // Triggers spell when power goes above (MiscA = 0) or falls below (MiscA = 1) specified percent value (once, not every time condition has meet)
         SPELL_AURA_BATTLEGROUND_PLAYER_POSITION_FACTIONAL       = 397,
         SPELL_AURA_BATTLEGROUND_PLAYER_POSITION                 = 398,
-        SPELL_AURA_MOD_TIME_RATE                                = 399,
+        SPELL_AURA_MOD_TIME_RATE                                = 399,  // NYI
         SPELL_AURA_MOD_SKILL_2                                  = 400,
         SPELL_AURA_ACT_AS_CONTROL_ZONE                          = 401,
         SPELL_AURA_MOD_OVERRIDE_POWER_DISPLAY                   = 402,
@@ -876,7 +876,7 @@ namespace SpellWork.Spell
         SPELL_AURA_412                                          = 412,
         SPELL_AURA_MOD_RANGED_ATTACK_DEFLECT_CHANCE             = 413,  // NYI
         SPELL_AURA_MOD_RANGED_ATTACK_BLOCK_CHANCE_IN_FRONT      = 414,  // NYI
-        SPELL_AURA_415                                          = 415,
+        SPELL_AURA_415                                          = 415,  // NYI
         SPELL_AURA_MOD_COOLDOWN_BY_HASTE_REGEN                  = 416,
         SPELL_AURA_MOD_GLOBAL_COOLDOWN_BY_HASTE_REGEN           = 417,
         SPELL_AURA_MOD_MAX_POWER                                = 418,
@@ -886,32 +886,32 @@ namespace SpellWork.Spell
         SPELL_AURA_MOD_ABSORB_TAKEN_PCT                         = 422,
         SPELL_AURA_MOD_MANA_COST_PCT                            = 423,
         SPELL_AURA_CASTER_IGNORE_LOS                            = 424,  // NYI
-        SPELL_AURA_425                                          = 425,
-        SPELL_AURA_426                                          = 426,
+        SPELL_AURA_425                                          = 425,  // NYI
+        SPELL_AURA_426                                          = 426,  // NYI
         SPELL_AURA_SCALE_PLAYER_LEVEL                           = 427,  // NYI
         SPELL_AURA_LINKED_SUMMON                                = 428,
-        SPELL_AURA_MOD_SUMMON_DAMAGE                            = 429,  // NYI - increases damage done by all summons, not just controlled pets
+        SPELL_AURA_MOD_DAMAGE_PCT_DONE_PET                      = 429,  // Only affects pets
         SPELL_AURA_PLAY_SCENE                                   = 430,
         SPELL_AURA_MOD_OVERRIDE_ZONE_PVP_TYPE                   = 431,
         SPELL_AURA_432                                          = 432,
         SPELL_AURA_433                                          = 433,
-        SPELL_AURA_434                                          = 434,
+        SPELL_AURA_434                                          = 434,  // NYI
         SPELL_AURA_435                                          = 435,
         SPELL_AURA_MOD_ENVIRONMENTAL_DAMAGE_TAKEN               = 436,
         SPELL_AURA_SET_SPEED                                    = 437,
         SPELL_AURA_PRELOAD_PHASE                                = 438,  // NYI
         SPELL_AURA_439                                          = 439,
-        SPELL_AURA_MOD_MULTISTRIKE_DAMAGE                       = 440,  // NYI
-        SPELL_AURA_MOD_MULTISTRIKE_CHANCE                       = 441,  // NYI
-        SPELL_AURA_MOD_READINESS                                = 442,  // NYI
+        SPELL_AURA_440                                          = 440,
+        SPELL_AURA_441                                          = 441,  // NYI
+        SPELL_AURA_MOD_READINESS                                = 442,
         SPELL_AURA_MOD_LEECH                                    = 443,  // NYI
         SPELL_AURA_444                                          = 444,
         SPELL_AURA_445                                          = 445,
-        SPELL_AURA_ADV_FLYING                                   = 446,
+        SPELL_AURA_BONUS_ACTION_BAR                             = 446,  // forces client to display specific action bar, just like SpellShapeshiftForm::BonusActionBar
         SPELL_AURA_MOD_XP_FROM_CREATURE_TYPE                    = 447,
-        SPELL_AURA_448                                          = 448,
+        SPELL_AURA_448                                          = 448,  // NYI
         SPELL_AURA_449                                          = 449,
-        SPELL_AURA_450                                          = 450,
+        SPELL_AURA_450                                          = 450,  // NYI
         SPELL_AURA_OVERRIDE_PET_SPECS                           = 451,
         SPELL_AURA_452                                          = 452,
         SPELL_AURA_CHARGE_RECOVERY_MOD                          = 453,
@@ -923,9 +923,9 @@ namespace SpellWork.Spell
         SPELL_AURA_IGNORE_MOVEMENT_FORCES                       = 459,
         SPELL_AURA_RESET_COOLDOWNS_ON_DUEL_START                = 460,  // NYI
         SPELL_AURA_461                                          = 461,
-        SPELL_AURA_MOD_HEALING_AND_ABSORB_FROM_CASTER           = 462,  // NYI
+        SPELL_AURA_MOD_HEALING_AND_ABSORB_FROM_CASTER           = 462,  // Deprecated
         SPELL_AURA_CONVERT_CRIT_RATING_PCT_TO_PARRY_RATING      = 463,
-        SPELL_AURA_MOD_ATTACK_POWER_OF_BONUS_ARMOR              = 464,  // NYI
+        SPELL_AURA_MOD_ATTACK_POWER_OF_BONUS_ARMOR              = 464,  // Deprecated
         SPELL_AURA_MOD_BONUS_ARMOR                              = 465,
         SPELL_AURA_MOD_BONUS_ARMOR_PCT                          = 466,  // Affects bonus armor gain from all sources except base stats
         SPELL_AURA_MOD_STAT_BONUS_PCT                           = 467,  // Affects stat gain from all sources except base stats
@@ -933,17 +933,17 @@ namespace SpellWork.Spell
         SPELL_AURA_SHOW_CONFIRMATION_PROMPT_WITH_DIFFICULTY     = 469,
         SPELL_AURA_MOD_AURA_TIME_RATE_BY_SPELL_LABEL            = 470,  // NYI
         SPELL_AURA_MOD_VERSATILITY                              = 471,
-        SPELL_AURA_472                                          = 472,
+        SPELL_AURA_472                                          = 472,  // NYI
         SPELL_AURA_PREVENT_DURABILITY_LOSS_FROM_COMBAT          = 473,  // Prevents durability loss from dealing/taking damage
         SPELL_AURA_REPLACE_ITEM_BONUS_TREE                      = 474,  // NYI
         SPELL_AURA_ALLOW_USING_GAMEOBJECTS_WHILE_MOUNTED        = 475,
-        SPELL_AURA_MOD_CURRENCY_GAIN_LOOTED                     = 476,
-        SPELL_AURA_477                                          = 477,
+        SPELL_AURA_MOD_CURRENCY_GAIN_LOOTED                     = 476,  // NYI
+        SPELL_AURA_477                                          = 477,  // NYI
         SPELL_AURA_478                                          = 478,
-        SPELL_AURA_479                                          = 479,
+        SPELL_AURA_479                                          = 479,  // NYI
         SPELL_AURA_MOD_ARTIFACT_ITEM_LEVEL                      = 480,
         SPELL_AURA_CONVERT_CONSUMED_RUNE                        = 481,
-        SPELL_AURA_482                                          = 482,
+        SPELL_AURA_482                                          = 482,  // NYI
         SPELL_AURA_SUPPRESS_TRANSFORMS                          = 483,  // NYI
         SPELL_AURA_ALLOW_INTERRUPT_SPELL                        = 484,
         SPELL_AURA_MOD_MOVEMENT_FORCE_MAGNITUDE                 = 485,
@@ -951,28 +951,28 @@ namespace SpellWork.Spell
         SPELL_AURA_COSMETIC_MOUNTED                             = 487,
         SPELL_AURA_DISABLE_GRAVITY                              = 488,
         SPELL_AURA_MOD_ALTERNATIVE_DEFAULT_LANGUAGE             = 489,
-        SPELL_AURA_490                                          = 490,
+        SPELL_AURA_490                                          = 490,  // NYI
         SPELL_AURA_MOD_HONOR_GAIN_PCT                           = 491,
-        SPELL_AURA_492                                          = 492,
-        SPELL_AURA_493                                          = 493, // 1 spell, 267116 - Animal Companion (modifies Call Pet)
-        SPELL_AURA_SET_POWER_POINT_CHARGE                       = 494, // NYI
+        SPELL_AURA_492                                          = 492,  // NYI
+        SPELL_AURA_493                                          = 493,  // NYI 1 spell, 267116 - Animal Companion (modifies Call Pet)
+        SPELL_AURA_SET_POWER_POINT_CHARGE                       = 494,  // NYI
         SPELL_AURA_TRIGGER_SPELL_ON_EXPIRE                      = 495,
-        SPELL_AURA_ALLOW_CHANGING_EQUIPMENT_IN_TORGHAST         = 496, // NYI
-        SPELL_AURA_MOD_ANIMA_GAIN                               = 497, // NYI
-        SPELL_AURA_CURRENCY_LOSS_PCT_ON_DEATH                   = 498, // NYI
+        SPELL_AURA_ALLOW_CHANGING_EQUIPMENT_IN_TORGHAST         = 496,  // NYI
+        SPELL_AURA_MOD_ANIMA_GAIN                               = 497,  // NYI
+        SPELL_AURA_CURRENCY_LOSS_PCT_ON_DEATH                   = 498,  // NYI
         SPELL_AURA_MOD_RESTED_XP_CONSUMPTION                    = 499,
         SPELL_AURA_IGNORE_SPELL_CHARGE_COOLDOWN                 = 500,
         SPELL_AURA_MOD_CRITICAL_DAMAGE_TAKEN_FROM_CASTER        = 501,
-        SPELL_AURA_MOD_VERSATILITY_DAMAGE_DONE_BENEFIT          = 502, // NYI
-        SPELL_AURA_MOD_VERSATILITY_HEALING_DONE_BENEFIT         = 503, // NYI
+        SPELL_AURA_MOD_VERSATILITY_DAMAGE_DONE_BENEFIT          = 502,  // NYI
+        SPELL_AURA_MOD_VERSATILITY_HEALING_DONE_BENEFIT         = 503,  // NYI
         SPELL_AURA_MOD_HEALING_TAKEN_FROM_CASTER                = 504,
-        SPELL_AURA_MOD_PLAYER_CHOICE_REROLLS                    = 505, // NYI
+        SPELL_AURA_MOD_PLAYER_CHOICE_REROLLS                    = 505,  // NYI
         SPELL_AURA_DISABLE_INERTIA                              = 506,
         SPELL_AURA_MOD_DAMAGE_TAKEN_BY_LABEL                    = 507,
-        SPELL_AURA_508                                          = 508,
-        SPELL_AURA_509                                          = 509,
-        SPELL_AURA_MODIFIED_RAID_INSTANCE                       = 510, // NYI; Related to "Fated" raid affixes
-        SPELL_AURA_APPLY_PROFESSION_EFFECT                      = 511, // NYI; MiscValue[0] = ProfessionEffectID
+        SPELL_AURA_508                                          = 508,  // NYI
+        SPELL_AURA_509                                          = 509,  // NYI
+        SPELL_AURA_MODIFIED_RAID_INSTANCE                       = 510,  // NYI; Related to "Fated" raid affixes
+        SPELL_AURA_APPLY_PROFESSION_EFFECT                      = 511,  // NYI; MiscValue[0] = ProfessionEffectID
         SPELL_AURA_512                                          = 512,
         SPELL_AURA_MOD_ADV_FLYING_AIR_FRICTION                  = 513,
         SPELL_AURA_MOD_ADV_FLYING_MAX_VEL                       = 514,
@@ -980,32 +980,32 @@ namespace SpellWork.Spell
         SPELL_AURA_516                                          = 516,
         SPELL_AURA_517                                          = 517,
         SPELL_AURA_MOD_ADV_FLYING_ADD_IMPULSE_MAX_SPEED         = 518,
-        SPELL_AURA_MOD_COOLDOWN_RECOVERY_RATE_ALL               = 519, // NYI; applies to all spells, not filtered by familyflags or label
+        SPELL_AURA_MOD_COOLDOWN_RECOVERY_RATE_ALL               = 519,  // NYI; applies to all spells, not filtered by familyflags or label
         SPELL_AURA_MOD_ADV_FLYING_BANKING_RATE                  = 520,
         SPELL_AURA_MOD_ADV_FLYING_PITCHING_RATE_DOWN            = 521,
         SPELL_AURA_MOD_ADV_FLYING_PITCHING_RATE_UP              = 522,
         SPELL_AURA_523                                          = 523,
         SPELL_AURA_MOD_ADV_FLYING_OVER_MAX_DECELERATION         = 524,
-        SPELL_AURA_DISPLAY_PROFESSION_EQUIPMENT                 = 525, // NYI; MiscValue[0] = Profession (enum, not id)
+        SPELL_AURA_DISPLAY_PROFESSION_EQUIPMENT                 = 525,  // NYI; MiscValue[0] = Profession (enum, not id)
         SPELL_AURA_526                                          = 526,
         SPELL_AURA_MOD_INCREASE_BACKWARD_SPEED                  = 527,
-        SPELL_AURA_ALLOW_BLOCKING_SPELLS                        = 528, // NYI
-        SPELL_AURA_MOD_SPELL_BLOCK_CHANCE                       = 529, // NYI
-        SPELL_AURA_530                                          = 530,
-        SPELL_AURA_531                                          = 531,
+        SPELL_AURA_ALLOW_BLOCKING_SPELLS                        = 528,  // NYI
+        SPELL_AURA_MOD_SPELL_BLOCK_CHANCE                       = 529,  // NYI
+        SPELL_AURA_530                                          = 530,  // NYI
+        SPELL_AURA_MOD_DAMAGE_PCT_DONE_SUMMON                   = 531,  // Affects all summons except pets
         SPELL_AURA_532                                          = 532,
-        SPELL_AURA_DISABLE_NAVIGATION                           = 533, // disables map pins
-        SPELL_AURA_534                                          = 534,
-        SPELL_AURA_535                                          = 535, // related to profession equipment; NYI; MiscValue[0] = Profession (enum, not id)
+        SPELL_AURA_DISABLE_NAVIGATION                           = 533,  // disables map pins
+        SPELL_AURA_534                                          = 534,  // NYI
+        SPELL_AURA_535                                          = 535,  // NYI related to profession equipment; NYI; MiscValue[0] = Profession (enum, not id)
         SPELL_AURA_IGNORE_SPELL_CREATURE_TYPE_REQUIREMENTS      = 536,
         SPELL_AURA_MOD_SPELL_DAMAGE_FROM_CASTER_BY_LABEL        = 537,
         SPELL_AURA_MOD_FAKE_INEBRIATION_MOVEMENT_ONLY           = 538,
         SPELL_AURA_ALLOW_MOUNT_IN_COMBAT                        = 539,
-        SPELL_AURA_MOD_SUPPORT_STAT                             = 540, // NYI
+        SPELL_AURA_MOD_SUPPORT_STAT                             = 540,  // NYI
         SPELL_AURA_MOD_REQUIRED_MOUNT_CAPABILITY_FLAGS          = 541,
-        SPELL_AURA_TRIGGER_SPELL_ON_STACK_AMOUNT                = 542, // NYI
-        SPELL_AURA_543                                          = 543,
-        SPELL_AURA_544                                          = 544,
+        SPELL_AURA_TRIGGER_SPELL_ON_STACK_AMOUNT                = 542,  // NYI
+        SPELL_AURA_543                                          = 543,  // NYI
+        SPELL_AURA_544                                          = 544,  // NYI
         SPELL_AURA_MOVE_SET_CANT_SWIM                           = 545,
         SPELL_AURA_546                                          = 546,
         SPELL_AURA_547                                          = 547,
@@ -1017,7 +1017,7 @@ namespace SpellWork.Spell
         SPELL_AURA_553                                          = 553,
         SPELL_AURA_554                                          = 554,
         SPELL_AURA_555                                          = 555,
-        SPELL_AURA_556                                          = 556,
+        SPELL_AURA_MOD_MELEE_DAMAGE_TAKEN                       = 556,
         SPELL_AURA_557                                          = 557,
         SPELL_AURA_558                                          = 558,
         SPELL_AURA_559                                          = 559,
@@ -1026,7 +1026,7 @@ namespace SpellWork.Spell
         SPELL_AURA_562                                          = 562,
         SPELL_AURA_563                                          = 563,
         SPELL_AURA_564                                          = 564,
-        SPELL_AURA_565                                          = 565,
+        SPELL_AURA_MOD_AOE_AVOIDANCE                            = 565,
         SPELL_AURA_566                                          = 566,
         SPELL_AURA_567                                          = 567,
         SPELL_AURA_568                                          = 568,
@@ -1037,7 +1037,7 @@ namespace SpellWork.Spell
         SPELL_AURA_573                                          = 573,
         SPELL_AURA_574                                          = 574,
         SPELL_AURA_575                                          = 575,
-        SPELL_AURA_576                                          = 576,
+        SPELL_AURA_MOD_INCREASES_SPELL_PCT_TO_HIT               = 576,
         SPELL_AURA_577                                          = 577,
         SPELL_AURA_578                                          = 578,
         SPELL_AURA_579                                          = 579,
@@ -1055,7 +1055,7 @@ namespace SpellWork.Spell
         SPELL_AURA_591                                          = 591,
         SPELL_AURA_592                                          = 592,
         SPELL_AURA_593                                          = 593,
-        SPELL_AURA_594                                          = 594,
+        SPELL_AURA_MOD_TARGET_RESIST_BY_SPELL_CLASS             = 594,
         SPELL_AURA_595                                          = 595,
         SPELL_AURA_596                                          = 596,
         SPELL_AURA_597                                          = 597,
@@ -1095,37 +1095,37 @@ namespace SpellWork.Spell
         SPELL_AURA_631                                          = 631,
         SPELL_AURA_632                                          = 632,
         SPELL_AURA_633                                          = 633,
-        SPELL_AURA_634                                          = 634,
-        SPELL_AURA_635                                          = 635,
+        SPELL_AURA_634                                          = 634,  // NYI
+        SPELL_AURA_635                                          = 635,  // NYI
         SPELL_AURA_636                                          = 636,
         SPELL_AURA_MOD_EXPLORATION_EXPERIENCE                   = 637,
         SPELL_AURA_MOD_CRITICAL_BLOCK_AMOUNT                    = 638,
-        SPELL_AURA_639                                          = 639,
+        SPELL_AURA_639                                          = 639,  // NYI
         SPELL_AURA_640                                          = 640,
         SPELL_AURA_641                                          = 641,
         SPELL_AURA_642                                          = 642,
-        SPELL_AURA_MOD_RANGED_ATTACK_SPEED_FLAT                 = 643, // NYI
+        SPELL_AURA_MOD_RANGED_ATTACK_SPEED_FLAT                 = 643,  // NYI
         SPELL_AURA_MOD_GRAVITY                                  = 644,
-        SPELL_AURA_645                                          = 645,
-        SPELL_AURA_ADD_FLAT_PVP_MODIFIER                        = 646,
-        SPELL_AURA_ADD_PCT_PVP_MODIFIER                         = 647,
-        SPELL_AURA_ADD_FLAT_PVP_MODIFIER_BY_SPELL_LABEL         = 648,
-        SPELL_AURA_ADD_PCT_PVP_MODIFIER_BY_SPELL_LABEL          = 649,
+        SPELL_AURA_645                                          = 645,  // NYI
+        SPELL_AURA_ADD_FLAT_PVP_MODIFIER                        = 646,  // NYI
+        SPELL_AURA_ADD_PCT_PVP_MODIFIER                         = 647,  // NYI
+        SPELL_AURA_ADD_FLAT_PVP_MODIFIER_BY_SPELL_LABEL         = 648,  // NYI
+        SPELL_AURA_ADD_PCT_PVP_MODIFIER_BY_SPELL_LABEL          = 649,  // NYI
         SPELL_AURA_650                                          = 650,
-        SPELL_AURA_ENABLE_EVENT_TRANSMOG_OUTFIT                 = 651,
-        SPELL_AURA_652                                          = 652,
-        SPELL_AURA_653                                          = 653,
-        SPELL_AURA_654                                          = 654,
-        SPELL_AURA_MOD_TRANSMOG_OUTFIT_UPDATE_COST              = 655,
+        SPELL_AURA_ENABLE_EVENT_TRANSMOG_OUTFIT                 = 651,  // NYI
+        SPELL_AURA_652                                          = 652,  // NYI
+        SPELL_AURA_653                                          = 653,  // NYI
+        SPELL_AURA_654                                          = 654,  // NYI
+        SPELL_AURA_MOD_TRANSMOG_OUTFIT_UPDATE_COST              = 655,  // NYI
         SPELL_AURA_656                                          = 656,
         SPELL_AURA_657                                          = 657,
         SPELL_AURA_658                                          = 658,
         SPELL_AURA_659                                          = 659,
         SPELL_AURA_660                                          = 660,
-        SPELL_AURA_ALTERED_FORM_IN_COMBAT                       = 661,
+        SPELL_AURA_ALTERED_FORM_IN_COMBAT                       = 661,  // NYI
         SPELL_AURA_662                                          = 662,
         SPELL_AURA_663                                          = 663,
-        SPELL_AURA_664                                          = 664,
+        SPELL_AURA_664                                          = 664,  // NYI (testing aura)
         SPELL_AURA_665                                          = 665,
         SPELL_AURA_666                                          = 666,
         SPELL_AURA_667                                          = 667,
@@ -1298,7 +1298,7 @@ namespace SpellWork.Spell
         TARGET_UNK_151                              = 151,
         TARGET_UNK_152                              = 152,
         TOTAL_SPELL_TARGETS
-    };
+    }
 
     ///<summary>
     ///Spell proc event related declarations (accessed using SpellMgr functions)
@@ -1358,7 +1358,7 @@ namespace SpellWork.Spell
         PROC_FLAG_LOOTED                          = 0x40000000,    // 30 Looted (took from loot, not opened loot window)
 
         PROC_FLAG_TAKE_HELPFUL_PERIODIC           = 0x80000000,    // 31 Take Helpful Periodic
-    };
+    }
 
     [Flags]
     public enum ProcFlags2 : uint
@@ -1379,7 +1379,7 @@ namespace SpellWork.Spell
         PROC_SPELL_TYPE_DAMAGE            = 0x0000001, // damage type of spell
         PROC_SPELL_TYPE_HEAL              = 0x0000002, // heal type of spell
         PROC_SPELL_TYPE_NO_DMG_HEAL       = 0x0000004, // other spells
-    };
+    }
 
     [Flags]
     public enum ProcFlagsSpellPhase : uint
@@ -1388,7 +1388,7 @@ namespace SpellWork.Spell
         PROC_SPELL_PHASE_CAST             = 0x0000001,
         PROC_SPELL_PHASE_HIT              = 0x0000002,
         PROC_SPELL_PHASE_FINISH           = 0x0000004,
-    };
+    }
 
     [Flags]
     public enum ProcFlagsHit : uint
@@ -1409,7 +1409,7 @@ namespace SpellWork.Spell
         PROC_HIT_INTERRUPT           = 0x0001000,
         PROC_HIT_FULL_BLOCK          = 0x0002000,
         PROC_HIT_DISPEL              = 0x0004000,
-    };
+    }
 
     [Flags]
     public enum ProcAttributes : uint
@@ -1423,7 +1423,7 @@ namespace SpellWork.Spell
 
         PROC_ATTR_REDUCE_PROC_60            = 0x0000080, // aura should have a reduced chance to proc if level of proc Actor > 60
         PROC_ATTR_CANT_PROC_FROM_ITEM_CAST  = 0x0000100, // do not allow aura proc if proc is caused by a spell casted by item
-    };
+    }
 
     public enum SpellSchools
     {
@@ -1434,7 +1434,7 @@ namespace SpellWork.Spell
         FROST  = 4,
         SHADOW = 5,
         ARCANE = 6
-    };
+    }
 
     [Flags]
     public enum SpellSchoolMask : byte
@@ -1458,7 +1458,7 @@ namespace SpellWork.Spell
         SPELL_SCHOOL_MASK_MAGIC = (SPELL_SCHOOL_MASK_HOLY | SPELL_SCHOOL_MASK_SPELL),
         // 127
         SPELL_SCHOOL_MASK_ALL   = (SPELL_SCHOOL_MASK_NORMAL | SPELL_SCHOOL_MASK_MAGIC)
-    };
+    }
 
     public enum Mechanics
     {
@@ -1499,7 +1499,7 @@ namespace SpellWork.Spell
         MECHANIC_INFECTED_3       = 34,
         MECHANIC_INFECTED_4       = 35,
         MECHANIC_TAUNTED          = 36,
-    };
+    }
 
     public enum SpellDmgClass
     {
@@ -1507,7 +1507,7 @@ namespace SpellWork.Spell
         SPELL_DAMAGE_CLASS_MAGIC  = 1,
         SPELL_DAMAGE_CLASS_MELEE  = 2,
         SPELL_DAMAGE_CLASS_RANGED = 3
-    };
+    }
 
     [Flags]
     public enum SpellPreventionType
@@ -1516,7 +1516,7 @@ namespace SpellWork.Spell
         SPELL_PREVENTION_TYPE_SILENCE       = 1,
         SPELL_PREVENTION_TYPE_PACIFY        = 2,
         SPELL_PREVENTION_TYPE_NO_ACTIONS    = 4
-    };
+    }
 
     [Flags]
     public enum ShapeshiftFormMask : ulong
@@ -1565,7 +1565,7 @@ namespace SpellWork.Spell
         FORM_WISP_FORM_2                = 1ul << 39,
         FORM_SOULSHAPE                  = 1ul << 40,
         FORM_FORGEBORNE_REVERIES        = 1ul << 41,
-    };
+    }
 
     public enum DispelType
     {
@@ -1581,7 +1581,7 @@ namespace SpellWork.Spell
         DISPEL_ENRAGE       = 9,
         DISPEL_ZG_TICKET    = 10,
         DESPEL_OLD_UNUSED   = 11
-    };
+    }
 
     public enum SpellModOp
     {
@@ -1625,7 +1625,7 @@ namespace SpellWork.Spell
         MaxAuraStacks               = 37,
         ProcCooldown                = 38,
         PowerCost2                  = 39, // Used when SpellPowerEntry::PowerIndex == 2
-    };
+    }
 
     public enum SpellPvpModifier
     {
@@ -1639,7 +1639,7 @@ namespace SpellWork.Spell
         PointsIndex2                = 7,
         PointsIndex3                = 8,
         PointsIndex4                = 9,
-    };
+    }
 
     [Flags]
     public enum SpellCastTargetFlags
@@ -1671,7 +1671,7 @@ namespace SpellWork.Spell
         TARGET_FLAG_UNK4000000      = 0x04000000,
         TARGET_FLAG_UNK10000000     = 0x10000000,
         TARGET_FLAG_UNK40000000     = 0x40000000,
-    };
+    }
 
     public enum Powers : sbyte
     {
@@ -1703,7 +1703,7 @@ namespace SpellWork.Spell
         POWER_ALTERNATE_MOUNT               = 25,
         MAX_POWERS                          = 26,
         POWER_HEALTH                        = -2            // (-2 as signed value)
-    };
+    }
 
     public enum AuraState
     {   // (C) used in caster aura state     (T) used in target aura state
@@ -1734,7 +1734,7 @@ namespace SpellWork.Spell
         AURA_STATE_HEALTHY_75_PERCENT           = 23,           // C   |
         AURA_STATE_WOUND_HEALTH_35_80           = 24,           //   T |
         AURA_STATE_WOUNDED_50_PERCENT           = 25            // C T |
-    };
+    }
 
     [Flags]
     enum InventoryTypeMask : long
@@ -1775,7 +1775,7 @@ namespace SpellWork.Spell
         EQUIPABLE_SPELL_UTILITY = 1L << 32,
         EQUIPABLE_SPELL_DEFENSIVE = 1L << 33,
         EQUIPABLE_SPELL_MOBILITY = 1L << 34
-    };
+    }
 
     public enum ItemClass
     {
@@ -1801,7 +1801,7 @@ namespace SpellWork.Spell
         PROFESSION                       = 19,
         HOUSING                          = 20,
         MAX
-    };
+    }
 
     [Flags]
     public enum ItemSubClassWeaponMask
@@ -1828,7 +1828,7 @@ namespace SpellWork.Spell
         CROSSBOW        = 1 << 18,
         WAND            = 1 << 19,
         FISHING_POLE    = 1 << 20
-    };
+    }
 
     [Flags]
     public enum ItemSubClassArmorMask
@@ -1846,7 +1846,7 @@ namespace SpellWork.Spell
         TOTEM           = 1 << 9,
         SIGIL           = 1 << 10,
         RELIC           = 1 << 11,
-    };
+    }
 
     [Flags]
     public enum ItemSubClassMiscMask
@@ -1881,7 +1881,7 @@ namespace SpellWork.Spell
         GAS_CLOUD       = 1 << 12,
         WILD_PET        = 1 << 13,
         ABERRATION      = 1 << 14
-    };
+    }
 
     [Flags]
     public enum SpellAtribute : uint
@@ -1918,7 +1918,7 @@ namespace SpellWork.Spell
         SPELL_ATTR0_NO_IMMUNITIES                                       = 0x20000000, // TITLE No Immunities DESCRIPTION Allows spell to pierce invulnerability, unless the invulnerability spell also has this attribute
         SPELL_ATTR0_HEARTBEAT_RESIST                                    = 0x40000000, // TITLE Heartbeat Resist DESCRIPTION Periodically re-rolls against resistance to potentially expire aura early
         SPELL_ATTR0_NO_AURA_CANCEL                                      = 0x80000000  // TITLE No Aura Cancel DESCRIPTION Prevents the player from voluntarily canceling a positive aura
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx : uint
@@ -1955,7 +1955,7 @@ namespace SpellWork.Spell
         SPELL_ATTR1_NAME_IN_CHANNEL_BAR                                 = 0x20000000, // TITLE Name in Channel Bar (client only)
         SPELL_ATTR1_DISPEL_ALL_STACKS                                   = 0x40000000, // TITLE Dispel All Stacks
         SPELL_ATTR1_CAST_WHEN_LEARNED                                   = 0x80000000  // TITLE Cast When Learned
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx2 : uint
@@ -1992,7 +1992,7 @@ namespace SpellWork.Spell
         SPELL_ATTR2_CANT_CRIT                                           = 0x20000000, // TITLE Can't Crit
         SPELL_ATTR2_ACTIVE_THREAT                                       = 0x40000000, // TITLE Active Threat
         SPELL_ATTR2_RETAIN_ITEM_CAST                                    = 0x80000000  // TITLE Retain Item Cast DESCRIPTION passes m_CastItem to triggered spells
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx3 : uint
@@ -2029,7 +2029,7 @@ namespace SpellWork.Spell
         SPELL_ATTR3_IGNORE_CASTER_MODIFIERS                             = 0x20000000, // TITLE Ignore Caster Modifiers
         SPELL_ATTR3_DO_NOT_DISPLAY_RANGE                                = 0x40000000, // TITLE Do Not Display Range (client only)
         SPELL_ATTR3_NOT_ON_AOE_IMMUNE                                   = 0x80000000  // TITLE Not On AOE Immune
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx4 : uint
@@ -2066,7 +2066,7 @@ namespace SpellWork.Spell
         SPELL_ATTR4_AURA_BOUNCE_FAILS_SPELL                             = 0x20000000, // TITLE Aura Bounce Fails Spell
         SPELL_ATTR4_OBSOLETE                                            = 0x40000000, // TITLE Obsolete
         SPELL_ATTR4_USE_FACING_FROM_SPELL                               = 0x80000000  // TITLE Use Facing From Spell
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx5 : uint
@@ -2103,7 +2103,7 @@ namespace SpellWork.Spell
         SPELL_ATTR5_AURA_UNIQUE_PER_CASTER                              = 0x20000000, // TITLE Aura Unique Per Caster
         SPELL_ATTR5_ALWAYS_SHOW_GROUND_TEXTURE                          = 0x40000000, // TITLE Always Show Ground Texture
         SPELL_ATTR5_ADD_MELEE_HIT_RATING                                = 0x80000000  // TITLE Add Melee Hit Rating
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx6 : uint
@@ -2140,7 +2140,7 @@ namespace SpellWork.Spell
         SPELL_ATTR6_IGNORE_CASTER_DAMAGE_MODIFIERS                      = 0x20000000, // TITLE Ignore Caster Damage Modifiers DESCRIPTION This prevents certain damage modifiers from applying - see implementation if you really care about details
         SPELL_ATTR6_DISABLE_TIED_EFFECT_POINTS                          = 0x40000000, /*NYI*/ // TITLE Disable Tied Effect Points
         SPELL_ATTR6_NO_CATEGORY_COOLDOWN_MODS                           = 0x80000000  // TITLE No Category Cooldown Mods
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx7 : uint
@@ -2177,7 +2177,7 @@ namespace SpellWork.Spell
         SPELL_ATTR7_REFLECTION_ONLY_DEFENDS                             = 0x20000000, // TITLE Reflection Only Defends
         SPELL_ATTR7_CAN_PROC_FROM_SUPPRESSED_TARGET_PROCS               = 0x40000000, // TITLE Can Proc From Suppressed Target Procs
         SPELL_ATTR7_ALWAYS_CAST_LOG                                     = 0x80000000  // TITLE Always Cast Log
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx8 : uint
@@ -2214,7 +2214,7 @@ namespace SpellWork.Spell
         SPELL_ATTR8_MASTERY_AFFECTS_POINTS                              = 0x20000000, // TITLE Mastery Affects Points
         SPELL_ATTR8_DISPLAY_LARGE_AURA_ICON_ON_UNIT_FRAMES_BOSS_AURA    = 0x40000000, // TITLE Display Large Aura Icon On Unit Frames (Boss Aura)
         SPELL_ATTR8_CAN_ATTACK_IMMUNE_PC                                = 0x80000000  // TITLE Can Attack ImmunePC DESCRIPTION Do not check UNIT_FLAG_IMMUNE_TO_PC in IsValidAttackTarget
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx9 : uint
@@ -2251,7 +2251,7 @@ namespace SpellWork.Spell
         SPELL_ATTR9_LOG_PASSIVE                                         = 0x20000000, // TITLE Log Passive (client only) DESCRIPTION Allows passive auras to trigger aura applied/refreshed/removed combat log events
         SPELL_ATTR9_NO_MOVEMENT_RADIUS_BONUS                            = 0x40000000, // TITLE No Movement Radius Bonus
         SPELL_ATTR9_CHANNEL_PERSISTS_ON_PET_FOLLOW                      = 0x80000000  // TITLE Channel Persists on Pet Follow
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx10 : uint
@@ -2288,7 +2288,7 @@ namespace SpellWork.Spell
         SPELL_ATTR10_THIS_MOUNT_IS_NOT_AT_THE_ACCOUNT_LEVEL             = 0x20000000, // 29 This mount is stored per-character
         SPELL_ATTR10_PREVENT_CLIENT_CAST_CANCEL                         = 0x40000000, // 30
         SPELL_ATTR10_ENFORCE_FACING_ON_PRIMARY_TARGET_ONLY              = 0x80000000  // 31
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx11 : uint
@@ -2325,7 +2325,7 @@ namespace SpellWork.Spell
         SPELL_ATTR11_DO_NOT_TREAT_AS_AREA_EFFECT                        = 0x20000000, // 29
         SPELL_ATTR11_CHECK_REQUIRED_TARGET_AURA_BY_CASTER               = 0x40000000, // 30
         SPELL_ATTR11_APPLY_ZONE_AURA_SPELL_TO_PETS = 0x80000000  // 31
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx12 : uint
@@ -2362,7 +2362,7 @@ namespace SpellWork.Spell
         SPELL_ATTR12_IGNORE_RESILIENCE                                  = 0x20000000, // 29
         SPELL_ATTR12_APPLY_RESILIENCE_TO_SELF_DAMAGE                    = 0x40000000, // 30
         SPELL_ATTR12_ONLY_PROC_FROM_CLASS_ABILITIES = 0x80000000  // 31
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx13 : uint
@@ -2399,7 +2399,7 @@ namespace SpellWork.Spell
         SPELL_ATTR13_REMOVE_AURA_ON_LEVEL_SCALE                         = 0x20000000, // 29
         SPELL_ATTR13_RECOMPUTE_AURA_ON_LEVEL_SCALE                      = 0x40000000, // 30
         SPELL_ATTR13_UPDATE_FALL_SPEED_AFTER_AURA_REMOVAL               = 0x80000000  // 31
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx14 : uint
@@ -2436,7 +2436,7 @@ namespace SpellWork.Spell
         SPELL_ATTR14_UNK29                                              = 0x20000000, // TITLE Unknown attribute 29@Attr14
         SPELL_ATTR14_UNK30                                              = 0x40000000, // TITLE Unknown attribute 30@Attr14
         SPELL_ATTR14_UNK31                                              = 0x80000000  // TITLE Unknown attribute 31@Attr14
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx15 : uint
@@ -2473,7 +2473,7 @@ namespace SpellWork.Spell
         SPELL_ATTR15_UNK29                                              = 0x20000000, // TITLE Unknown attribute 29@Attr15
         SPELL_ATTR15_UNK30                                              = 0x40000000, // TITLE Unknown attribute 30@Attr15
         SPELL_ATTR15_UNK31                                              = 0x80000000  // TITLE Unknown attribute 31@Attr15
-    };
+    }
 
     [Flags]
     public enum SpellAtributeEx16 : uint
@@ -2510,7 +2510,7 @@ namespace SpellWork.Spell
         SPELL_ATTR16_UNK29                                              = 0x20000000, // TITLE Unknown attribute 29@Attr16
         SPELL_ATTR16_UNK30                                              = 0x40000000, // TITLE Unknown attribute 30@Attr16
         SPELL_ATTR16_UNK31                                              = 0x80000000  // TITLE Unknown attribute 31@Attr16
-    };
+    }
 
     [Flags]
     public enum SpellEffectAttributes : uint
@@ -2539,7 +2539,7 @@ namespace SpellWork.Spell
         DontFailSpellOnTargetingFailure         = 0x00100000, /*NYI*/
         IgnoreDuringCooldownTimeRateCalculation = 0x00800000, /*NYI*/
         DamageOnlyAbsorbShields                 = 0x04000000, /*NYI*/ // Effects with this attribute only reduce absorbs on targets hit without actually dealing damage
-    };
+    }
 
     [Flags]
     public enum CombatRating
@@ -2576,7 +2576,7 @@ namespace SpellWork.Spell
         CR_VERSATILITY_HEALING_DONE = 1 << 29,
         CR_VERSATILITY_DAMAGE_TAKEN = 1 << 30,
         CR_UNUSED_12                = 1 << 31
-    };
+    }
 
     public enum UnitMods
     {
@@ -2585,7 +2585,7 @@ namespace SpellWork.Spell
         UNIT_MOD_STAT_STAMINA,
         UNIT_MOD_STAT_INTELLECT,
         UNIT_MOD_STAT_SPIRIT
-    };
+    }
 
     [Flags]
     enum SpellInterruptFlags
@@ -2602,7 +2602,7 @@ namespace SpellWork.Spell
         ZeroDamageCancels           = 0x00000100,
         DamagePushback              = 0x00000200,
         DamageCancels               = 0x00000400
-    };
+    }
 
     [Flags]
     enum SpellAuraInterruptFlags : uint
@@ -2640,7 +2640,7 @@ namespace SpellWork.Spell
         Login                       = 0x20000000,
         Summon                      = 0x40000000,
         LeavingCombat               = 0x80000000,
-    };
+    }
 
     [Flags]
     enum SpellAuraInterruptFlags2 : uint
@@ -2672,7 +2672,7 @@ namespace SpellWork.Spell
         StartOfEncounter                            = 0x00800000,
         EndOfEncounter                              = 0x01000000,
         ReleaseEmpower                              = 0x02000000,
-    };
+    }
 
     public enum Classes
     {
