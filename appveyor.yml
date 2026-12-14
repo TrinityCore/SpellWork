@@ -4,8 +4,13 @@ configuration:
 - Debug
 - Release
 platform: Any CPU
+clone_depth: 1
+environment:
+  DOTNET_NOLOGO: true
+  DOTNET_GENERATE_ASPNET_CERTIFICATE: false
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
 before_build:
-- cmd: dotnet restore
+- ps: dotnet restore
 build:
   verbosity: minimal
   project: SpellWork.slnx
