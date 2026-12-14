@@ -80,5 +80,6 @@ namespace SpellWork.DBC.Structures
         public sbyte RequiredLevel;
         public sbyte InventoryType;
         public sbyte OverallQualityID;
+        public byte AmmoType;
     }
 }

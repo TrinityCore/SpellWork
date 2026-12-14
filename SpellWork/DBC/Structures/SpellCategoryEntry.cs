@@ -12,5 +12,5 @@ namespace SpellWork.DBC.Structures
         public int MaxCharges;
         public int ChargeRecoveryTime;
         public int TypeMask;
-    };
+    }
 }

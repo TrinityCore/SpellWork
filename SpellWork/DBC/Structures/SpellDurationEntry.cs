@@ -7,6 +7,7 @@ namespace SpellWork.DBC.Structures
         [Index(true)]
         public uint ID;
         public int Duration;
+        public int DurationPerLevel;
         public int MaxDuration;
         public int DurationPerResource;
     }

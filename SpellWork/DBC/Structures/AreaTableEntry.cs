@@ -17,6 +17,7 @@ namespace SpellWork.DBC.Structures
         public ushort UwAmbience;
         public ushort ZoneMusic;
         public ushort UwZoneMusic;
+        public sbyte ExplorationLevel;
         public ushort IntroSound;
         public uint UwIntroSound;
         public byte FactionGroupMask;

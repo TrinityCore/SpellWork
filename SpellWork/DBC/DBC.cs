@@ -19,7 +19,7 @@ namespace SpellWork.DBC
 {
     public static class DBC
     {
-        public const string Version = "SpellWork 12.1.5";
+        public const string Version = "SpellWork 12.1.7";
         public const uint MaxLevel = 90;
         public const uint MaxItemLevel = 1300;
 

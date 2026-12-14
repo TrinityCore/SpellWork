@@ -22,6 +22,8 @@ namespace SpellWork.DBC.Structures
         public short TradeSkillCategoryID;
         public short SkillupSkillLineID;
         [Cardinality(2)]
+        public int[] CharacterPoints = new int[2];
+        [Cardinality(2)]
         public int[] RaceMask = new int[2];
     }
 }
