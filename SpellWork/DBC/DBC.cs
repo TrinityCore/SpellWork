@@ -88,7 +88,7 @@ namespace SpellWork.DBC
 
                    try
                    {
-                       dbc.SetValue(dbc.GetValue(null), CreateInstance(dbc.PropertyType, name, hotfixReader));
+                       dbc.SetValue(null, CreateInstance(dbc.PropertyType, name, hotfixReader));
                    }
                    catch (DirectoryNotFoundException)
                    {
@@ -108,8 +108,8 @@ namespace SpellWork.DBC
             progressHandler.SetProgress((int)Progress.Stores);
 
             {
-                var spells = CreateInstance<Storage<SpellEntry>>("Spell", hotfixReader);
-                var spellNames = CreateInstance<Storage<SpellNameEntry>>("SpellName", hotfixReader);
+                var spells = LoadStorage("Spell", CreateInstance<SpellEntry>, hotfixReader);
+                var spellNames = LoadStorage("SpellName", CreateInstance<SpellNameEntry>, hotfixReader);
                 foreach (var spell in spellNames)
                     SpellInfoStore[(int) spell.Value.ID] = new SpellInfo(spell.Value.Name, spells.GetValue((int) spell.Value.ID));
             }
@@ -118,7 +118,7 @@ namespace SpellWork.DBC
             {
                 () =>
                 {
-                    var spellMiscs = CreateInstance<Storage<SpellMiscEntry>>("SpellMisc", hotfixReader);
+                    var spellMiscs = LoadStorage("SpellMisc", CreateInstance<SpellMiscEntry>, hotfixReader);
                     foreach (var spellMisc in spellMiscs.Values)
                     {
                         if (spellMisc.DifficultyID != 0)
@@ -142,7 +142,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellEffects = CreateInstance<Storage<SpellEffectEntry>>("SpellEffect", hotfixReader);
+                    var spellEffects = LoadStorage("SpellEffect", CreateInstance<SpellEffectEntry>, hotfixReader);
                     foreach (var effect in spellEffects.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(effect.SpellID, out var spellInfo))
@@ -176,7 +176,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellTargetRestrictions = CreateInstance<Storage<SpellTargetRestrictionsEntry>>("SpellTargetRestrictions", hotfixReader);
+                    var spellTargetRestrictions = LoadStorage("SpellTargetRestrictions", CreateInstance<SpellTargetRestrictionsEntry>, hotfixReader);
                     foreach (var spellTargetRestriction in spellTargetRestrictions.Values)
                     {
                         if (spellTargetRestriction.DifficultyID != 0)
@@ -195,7 +195,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellXSpellVisuals = CreateInstance<Storage<SpellXSpellVisualEntry>>("SpellXSpellVisual", hotfixReader);
+                    var spellXSpellVisuals = LoadStorage("SpellXSpellVisual", CreateInstance<SpellXSpellVisualEntry>, hotfixReader);
                     foreach (var spellXSpellVisual in spellXSpellVisuals.Values.Where(effect => effect.CasterPlayerConditionID == 0))
                     {
                         if (spellXSpellVisual.DifficultyID != 0)
@@ -214,7 +214,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellScalings = CreateInstance<Storage<SpellScalingEntry>>("SpellScaling", hotfixReader);
+                    var spellScalings = LoadStorage("SpellScaling", CreateInstance<SpellScalingEntry>, hotfixReader);
                     foreach (var spellScaling in spellScalings.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(spellScaling.SpellID, out var spellInfo))
@@ -230,8 +230,8 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellAuraOptions = CreateInstance<Storage<SpellAuraOptionsEntry>>("SpellAuraOptions", hotfixReader);
-                    var spellProcsPerMinutes = CreateInstance<Storage<SpellProcsPerMinuteEntry>>("SpellProcsPerMinute", hotfixReader);
+                    var spellAuraOptions = LoadStorage("SpellAuraOptions", CreateInstance<SpellAuraOptionsEntry>, hotfixReader);
+                    var spellProcsPerMinutes = LoadStorage("SpellProcsPerMinute", CreateInstance<SpellProcsPerMinuteEntry>, hotfixReader);
                     foreach (var auraOptions in spellAuraOptions.Values)
                     {
                         if (auraOptions.DifficultyID != 0)
@@ -252,7 +252,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellAuraRestrictions = CreateInstance<Storage<SpellAuraRestrictionsEntry>>("SpellAuraRestrictions", hotfixReader);
+                    var spellAuraRestrictions = LoadStorage("SpellAuraRestrictions", CreateInstance<SpellAuraRestrictionsEntry>, hotfixReader);
                     foreach (var auraRestrictions in spellAuraRestrictions.Values)
                     {
                         if (auraRestrictions.DifficultyID != 0)
@@ -271,7 +271,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellCategories = CreateInstance<Storage<SpellCategoriesEntry>>("SpellCategories", hotfixReader);
+                    var spellCategories = LoadStorage("SpellCategories", CreateInstance<SpellCategoriesEntry>, hotfixReader);
                     foreach (var categories in spellCategories.Values)
                     {
                         if (categories.DifficultyID != 0)
@@ -290,7 +290,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellCastingRequirements = CreateInstance<Storage<SpellCastingRequirementsEntry>>("SpellCastingRequirements", hotfixReader);
+                    var spellCastingRequirements = LoadStorage("SpellCastingRequirements", CreateInstance<SpellCastingRequirementsEntry>, hotfixReader);
                     foreach (var castingRequirements in spellCastingRequirements.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(castingRequirements.SpellID, out var spellInfo))
@@ -306,7 +306,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellClassOptions = CreateInstance<Storage<SpellClassOptionsEntry>>("SpellClassOptions", hotfixReader);
+                    var spellClassOptions = LoadStorage("SpellClassOptions", CreateInstance<SpellClassOptionsEntry>, hotfixReader);
                     foreach (var classOptions in spellClassOptions.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(classOptions.SpellID, out var spellInfo))
@@ -327,7 +327,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellCooldowns = CreateInstance<Storage<SpellCooldownsEntry>>("SpellCooldowns", hotfixReader);
+                    var spellCooldowns = LoadStorage("SpellCooldowns", CreateInstance<SpellCooldownsEntry>, hotfixReader);
                     foreach (var cooldowns in spellCooldowns.Values)
                     {
                         if (cooldowns.DifficultyID != 0)
@@ -346,7 +346,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellInterrupts = CreateInstance<Storage<SpellInterruptsEntry>>("SpellInterrupts", hotfixReader);
+                    var spellInterrupts = LoadStorage("SpellInterrupts", CreateInstance<SpellInterruptsEntry>, hotfixReader);
                     foreach (var interrupt in spellInterrupts)
                     {
                         if (interrupt.Value.DifficultyID != 0)
@@ -365,7 +365,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellEquippedItems = CreateInstance<Storage<SpellEquippedItemsEntry>>("SpellEquippedItems", hotfixReader);
+                    var spellEquippedItems = LoadStorage("SpellEquippedItems", CreateInstance<SpellEquippedItemsEntry>, hotfixReader);
                     foreach (var equippedItems in spellEquippedItems.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(equippedItems.SpellID, out var spellInfo))
@@ -381,7 +381,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellLabels = CreateInstance<Storage<SpellLabelEntry>>("SpellLabel", hotfixReader);
+                    var spellLabels = LoadStorage("SpellLabel", CreateInstance<SpellLabelEntry>, hotfixReader);
                     foreach (var label in spellLabels.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(label.SpellID, out var spellInfo))
@@ -396,7 +396,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellLevels = CreateInstance<Storage<SpellLevelsEntry>>("SpellLevels", hotfixReader);
+                    var spellLevels = LoadStorage("SpellLevels", CreateInstance<SpellLevelsEntry>, hotfixReader);
                     foreach (var levels in spellLevels.Values)
                     {
                         if (levels.DifficultyID != 0)
@@ -414,7 +414,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellPowers = CreateInstance<Storage<SpellPowerEntry>>("SpellPower", hotfixReader);
+                    var spellPowers = LoadStorage("SpellPower", CreateInstance<SpellPowerEntry>, hotfixReader);
                     foreach (var power in spellPowers.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(power.SpellID, out var spellInfo))
@@ -430,7 +430,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellReagents = CreateInstance<Storage<SpellReagentsEntry>>("SpellReagents", hotfixReader);
+                    var spellReagents = LoadStorage("SpellReagents", CreateInstance<SpellReagentsEntry>, hotfixReader);
                     foreach (var reagents in spellReagents.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(reagents.SpellID, out var spellInfo))
@@ -446,7 +446,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellReagentsCurrencies = CreateInstance<Storage<SpellReagentsCurrencyEntry>>("SpellReagentsCurrency", hotfixReader);
+                    var spellReagentsCurrencies = LoadStorage("SpellReagentsCurrency", CreateInstance<SpellReagentsCurrencyEntry>, hotfixReader);
                     foreach (var spellReagentsCurrency in spellReagentsCurrencies.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(spellReagentsCurrency.SpellID, out var spellInfo))
@@ -462,7 +462,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellShapeshifts = CreateInstance<Storage<SpellShapeshiftEntry>>("SpellShapeshift", hotfixReader);
+                    var spellShapeshifts = LoadStorage("SpellShapeshift", CreateInstance<SpellShapeshiftEntry>, hotfixReader);
                     foreach (var spellShapeshift in spellShapeshifts.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(spellShapeshift.SpellID, out var spellInfo))
@@ -478,7 +478,7 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellTotems = CreateInstance<Storage<SpellTotemsEntry>>("SpellTotems", hotfixReader);
+                    var spellTotems = LoadStorage("SpellTotems", CreateInstance<SpellTotemsEntry>, hotfixReader);
                     foreach (var spellTotem in spellTotems.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(spellTotem.SpellID, out var spellInfo))
@@ -493,8 +493,8 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var spellXDescriptionVariables = CreateInstance<Storage<SpellXDescriptionVariablesEntry>>("SpellXDescriptionVariables", hotfixReader);
-                    var spellDescriptionVariables = CreateInstance<Storage<SpellDescriptionVariablesEntry>>("SpellDescriptionVariables", hotfixReader);
+                    var spellXDescriptionVariables = LoadStorage("SpellXDescriptionVariables", CreateInstance<SpellXDescriptionVariablesEntry>, hotfixReader);
+                    var spellDescriptionVariables = LoadStorage("SpellDescriptionVariables", CreateInstance<SpellDescriptionVariablesEntry>, hotfixReader);
                     foreach (var descriptionVariable in spellXDescriptionVariables.Values)
                     {
                         if (!SpellInfoStore.TryGetValue(descriptionVariable.SpellID, out var spellInfo))
@@ -508,9 +508,9 @@ namespace SpellWork.DBC
                 },
                 () =>
                 {
-                    var itemEffects = CreateInstance<Storage<ItemEffectEntry>>("ItemEffect", hotfixReader);
-                    var itemSparses = CreateInstance<Storage<ItemSparseEntry>>("ItemSparse", hotfixReader);
-                    var itemXItemEffects = CreateInstance<Storage<ItemXItemEffectEntry>>("ItemXItemEffect", hotfixReader);
+                    var itemEffects = LoadStorage("ItemEffect", CreateInstance<ItemEffectEntry>, hotfixReader);
+                    var itemSparses = LoadStorage("ItemSparse", CreateInstance<ItemSparseEntry>, hotfixReader);
+                    var itemXItemEffects = LoadStorage("ItemXItemEffect", CreateInstance<ItemXItemEffectEntry>, hotfixReader);
 
                     foreach (var itemXItemEffect in itemXItemEffects.Values)
                     {
@@ -560,9 +560,20 @@ namespace SpellWork.DBC
             return storage;
         }
 
-        private static T CreateInstance<T>(string name, HotfixReader hotfixReader)
+        private static Storage<TRow> CreateInstance<TRow>(DBParser db2Reader) where TRow : class, new()
         {
-            return CreateInstance(typeof(T), name, hotfixReader);
+            return new Storage<TRow>(db2Reader);
+        }
+
+        private static Storage<TRow> LoadStorage<TRow>(string name, Func<DBParser, Storage<TRow>> storageFactory, HotfixReader hotfixReader) where TRow : class, new()
+        {
+            var db2Reader = new DBParser($@"{Settings.Default.DbcPath}\{Settings.Default.Locale}\{name}.db2");
+
+            var storage = storageFactory(db2Reader);;
+
+            hotfixReader?.ApplyHotfixes(storage, db2Reader);
+
+            return storage;
         }
 
         public static uint SelectedLevel = MaxLevel;
